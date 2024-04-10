@@ -1,0 +1,18 @@
+Algoritmo "AT-10"
+
+Var
+X : INTEIRO
+
+Inicio
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (X)
+ESCREVAL ()
+SE X%2=0 ENTAO
+ESCREVAL ("PAR")
+SENAO
+ESCREVAL ("IMPAR")
+FIMSE
+
+
+
+Fimalgoritmo

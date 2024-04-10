@@ -1,0 +1,16 @@
+Algoritmo "AT-20"
+
+Var
+ANO : INTEIRO
+
+Inicio
+ESCREVA ("DIGITE O ANO: ")
+LEIA (ANO)
+ESCREVAL ()
+SE ANO%4=0 ENTAO
+   ESCREVA ("É UM ANO BISSEXTO")
+   SENAO
+        ESCREVA ("NÃO É UM ANO BISSEXTO")
+FIMSE
+
+Fimalgoritmo

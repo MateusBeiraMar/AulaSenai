@@ -1,0 +1,16 @@
+Algoritmo "AT-14"
+
+Var
+X : REAL
+
+Inicio
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (X)
+ESCREVAL ()
+SE X%2=0 ENTAO
+   ESCREVA ("RESULTADO: ",X*2)
+SENAO
+   ESCREVA ("RESULTADO: ",X*3)
+FIMSE
+
+Fimalgoritmo

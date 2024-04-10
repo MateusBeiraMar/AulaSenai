@@ -1,0 +1,17 @@
+Algoritmo "AT-27"
+
+Var
+CONT : INTEIRO
+SOMA,X : REAL
+Inicio
+SOMA<-0
+
+PARA CONT DE 1 ATE 5 FACA
+     ESCREVA ("DIGITE UM NÚMERO: ")
+     LEIA (X)
+     SOMA<-SOMA+X
+FIMPARA
+
+ESCREVA (SOMA," ",SOMA/5)
+
+Fimalgoritmo

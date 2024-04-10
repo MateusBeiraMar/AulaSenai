@@ -1,0 +1,30 @@
+Algoritmo "AT-17"
+
+Var
+NUM1,NUM2,Y,X,T : REAL
+
+Inicio
+ESCREVA ("DIGITE UM NÚM: ")
+LEIA (NUM1)
+ESCREVA ("DIGITE UM NÚM: ")
+LEIA (NUM2)
+
+SE NUM1>0 ENTAO
+   X<-(5*NUM1+1)/3
+   SENAO
+        X<-5*NUM2+2
+FIMSE
+
+SE NUM2<7 ENTAO
+   T<-5*NUM2+2
+   SENAO
+        T<-(5*NUM1+1)/3
+FIMSE
+
+Y<-(7*(X*X)-3*X-8*T)/(5*X+7)
+
+ESCREVAL ()
+ESCREVA ("O RESULTADO É: ",Y)
+
+
+Fimalgoritmo

@@ -1,0 +1,15 @@
+Algoritmo "BEM VINDO!"
+
+Var
+
+NOME : CARACTER
+
+
+Inicio
+
+ESCREVA ("ESCREVA SEU NOME: ")
+LEIA (NOME)
+ESCREVAL ("BEM VINDO ",NOME,"!")
+ESCREVAL ("LOGO VC SERÁ ATENDIDO")
+
+Fimalgoritmo

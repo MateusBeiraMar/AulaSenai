@@ -1,0 +1,12 @@
+Algoritmo "AT-9"
+
+Var
+X : REAL
+
+Inicio
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (X)
+ESCREVAL ()
+ESCREVAL ("CELSIUS PARA FAHRENHEIT: ", (X*9)/5+32)
+
+Fimalgoritmo

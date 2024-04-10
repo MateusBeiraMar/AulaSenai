@@ -1,0 +1,13 @@
+Algoritmo "AT-25"
+
+Var
+CONT : INTEIRO
+
+Inicio
+PARA CONT DE 20 ATE 50 FACA
+     SE CONT%3=0 ENTAO
+        ESCREVAL (CONT)
+     FIMSE
+FIMPARA
+
+Fimalgoritmo

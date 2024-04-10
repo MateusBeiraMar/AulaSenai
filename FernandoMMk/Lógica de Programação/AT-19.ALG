@@ -1,0 +1,27 @@
+Algoritmo "AT-19"
+
+Var
+NOTA1,NOTA2,NOTA3,MEDIA : REAL
+
+Inicio
+ESCREVA ("DIGITE A PRIMEIRA NOTA: ")
+LEIA (NOTA1)
+ESCREVA ("DIGITE A SEGUNDA NOTA: ")
+LEIA (NOTA2)
+ESCREVA ("DIGITE A TERCEIRA NOTA: ")
+LEIA (NOTA3)
+MEDIA<-(NOTA1+NOTA2+NOTA3)/3
+ESCREVAL ()
+SE MEDIA<4 ENTAO
+   ESCREVA ("REPROVADO")
+           SENAO
+                SE MEDIA<7 ENTAO
+                   ESCREVA ("EXAME")
+                   SENAO
+                        ESCREVA ("APROVADO")
+                FIMSE
+FIMSE
+
+
+
+Fimalgoritmo

@@ -1,0 +1,16 @@
+31/07/23
+
+mult= *
+divisão= /
+adição= +
+subtração= -
+
+Tirar da formula = 1- copiar coluna 2- colar valores
+
+09/08
+
+Análise Crítica
+Algoritmo
+Modelos de desenvolvimento
+Tabela Verdade
+Portugol ( VisuAlg )

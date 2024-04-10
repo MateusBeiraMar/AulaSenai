@@ -1,0 +1,33 @@
+Algoritmo "EX-1"
+
+Var
+X,Y,R : REAL
+OP : CARACTER
+Inicio
+ESCREVAL ("INFORME UM NÚMERO: ")
+LEIA (X)
+ESCREVAL ("INFORME UM NÚMERO: ")
+LEIA (Y)
+ESCREVAL ("INFORME O TIPO DE OPERAÇÃO (+,-,*,/): ")
+LEIA (OP)
+
+SE OP = "+" ENTAO
+ R <- X+Y
+FIMSE
+
+SE OP = "-" ENTAO
+ R <- X-Y
+FIMSE
+ 
+SE OP = "*" ENTAO
+ R <- X*Y
+FIMSE
+
+SE OP = "/" ENTAO
+ R <- X/Y
+FIMSE
+
+ESCREVAL ()
+ESCREVA ("O RESULTADO É: ",R)
+
+Fimalgoritmo

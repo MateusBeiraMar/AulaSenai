@@ -1,0 +1,16 @@
+Algoritmo "AT-7"
+
+Var
+X,Y,Z : INTEIRO
+
+
+Inicio
+ESCREVAL ("INFORME O VALOR DE X: ")
+LEIA (X)
+ESCREVAL ("INFORME O VALOR DE Y: ")
+LEIA (Y)
+ESCREVAL ("INFORME O VALOR DE Z: ")
+LEIA (Z)
+ESCREVAL ("O VALOR DE MS E MP É: ",(X+Y+Z)/3," ",(2*X+3*Y+5*Z)/(2+3+5))
+
+Fimalgoritmo

@@ -1,0 +1,47 @@
+Algoritmo "AT-16"
+
+Var
+N1,N2,N3 : INTEIRO
+
+Inicio
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (N1)
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (N2)
+ESCREVA ("DIGITE UM NÚMERO: ")
+LEIA (N3)
+ESCREVAL ()
+
+
+SE (N1<N2) E (N1<N3) ENTAO
+   SE (N2<N3) ENTAO
+      ESCREVA (N1,N2,N3)
+      SENAO
+           ESCREVA (N1,N3,N2)
+      FIMSE
+FIMSE
+
+SE (N2<N1) E (N2<N3) ENTAO
+   SE (N1<N3) ENTAO
+      ESCREVA (N2,N1,N3)
+      SENAO
+           ESCREVA (N2,N3,N1)
+      FIMSE
+FIMSE
+
+SE (N3<N1) E (N3<N2) ENTAO
+   SE (N1<N2) ENTAO
+      ESCREVA (N3,N1,N2)
+      SENAO
+           ESCREVA (N3,N2,N1)
+      FIMSE
+FIMSE
+
+
+
+
+
+
+
+
+Fimalgoritmo
