@@ -4,7 +4,10 @@ import org.example.banco.CarroSQL;
 import org.example.entidades.Carro;
 
 import java.sql.SQLException;
+import java.util.List;
 import java.util.Scanner;
+
+import static org.example.banco.CarroSQL.ListaTodos;
 
 public class TelaCarro {
 
@@ -27,6 +30,19 @@ public class TelaCarro {
             CarroSQL.salvarCarro(carro);
 
         } catch (SQLException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public static void listaCarros(){
+        try {
+            List<Carro> carros = ListaTodos();
+
+            System.out.println("ID    Placa      Modelo");
+            for (Carro carro : carros) {
+                System.out.printf("%-5d %-8s %-20s\n",carro.getId(),carro.getPlaca(),carro.getModelo());
+            }
+        }catch (Exception e){
             e.printStackTrace();
         }
     }

@@ -6,8 +6,25 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
 
 public class CarroSQL {
+
+    public static List<Carro> ListaTodos() throws SQLException {
+        Connection connection = ConnectionFactory.getConnection();
+        PreparedStatement pstmt = connection.prepareStatement("Select * From Carros Order by ID");
+        ArrayList<Carro> ListaCarro = new ArrayList<>();
+        ResultSet rs = pstmt.executeQuery();
+        while(rs.next()){
+            Carro carro = new Carro();
+            carro.setId(rs.getInt("id"));
+            carro.setModelo(rs.getString("modelo"));
+            carro.setPlaca(rs.getString("placa"));
+            ListaCarro.add(carro);
+        }
+        return ListaCarro;
+    }
 
     public static Carro getCarroid(int id) throws SQLException {
         Connection connection = ConnectionFactory.getConnection();
@@ -29,18 +46,18 @@ public class CarroSQL {
     public static void salvarCarro(Carro carro) throws SQLException {
         Connection connection = ConnectionFactory.getConnection();
 
+        PreparedStatement pre;
         if (carro.getId() != null){
-            PreparedStatement pre = connection.prepareStatement("update Carros set modelo = ?, placa = ? where id = ?");
+            pre = connection.prepareStatement("update Carros set modelo = ?, placa = ? where id = ?");
             pre.setString(1, carro.getModelo());
             pre.setString(2, carro.getPlaca());
             pre.setInt(3, carro.getId());
-            pre.execute();
         }else{
-            PreparedStatement pre = connection.prepareStatement("insert into Carros (modelo, placa) values (?, ?)");
+            pre = connection.prepareStatement("insert into Carros (modelo, placa) values (?, ?)");
             pre.setString(1, carro.getModelo());
             pre.setString(2, carro.getPlaca());
-            pre.execute();
         }
+        pre.execute();
     }
 
 }
