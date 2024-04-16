@@ -1,6 +1,6 @@
 package org.example;
 import org.example.banco.ConnectionFactory;
-import org.example.telas.TelaCarro;
+import org.example.telas.TelaMotorista;
 
 public class Main {
     public static void main(String[] args) {
@@ -11,7 +11,7 @@ public class Main {
             return;
         }
 
-        TelaCarro.listaCarros();
+        TelaMotorista.listaMotorista();
 
         ConnectionFactory.closeConnection();
 
