@@ -1,0 +1,10 @@
+<table class="table table-bordered table-striped table-hover">
+    <thead>
+        <th>Resultados</th>
+    </thead>
+    <tbody>
+        <tr th:each="resultado : ${resultados}">
+            <td th:text="${resultado}"></td>
+        </tr>
+    </tbody>
+</table>
