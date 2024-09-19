@@ -1,0 +1,20 @@
+<div class="row mt-4">
+    <div class="col-6">
+        <h4 class="text-center">SOMA</h4>
+        <h1 class="text-center" th:text="${resultados.soma}"></h1>
+    </div>
+    <div class="col-6">
+        <table class="table table-bordered table-striped table-hover">
+            <thead>
+                <th>Dado</th>
+                <th>Resultado</th>
+            </thead>
+            <tbody>
+                <tr th:each="resultado , cont : ${resultados.resultados}">
+                    <td th:text="${cont.index + 1}"></td>
+                    <td th:text="${resultado}"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
