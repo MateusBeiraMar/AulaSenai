@@ -1,0 +1,23 @@
+<div class="row" th:id="'a'+${atividade.id}">
+    <div class="col-3">
+        <span th:text="${atividade.nome}"></span>
+    </div>
+    <div class="col-3">
+        <span th:text="${atividade.data}"></span>
+    </div>
+    <div class="col-3">
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" th:attr="data-codigo=${atividade.id}">
+            <label class="form-check-label">
+                Concluído
+            </label>
+        </div>
+    </div>
+    <div class="col-3">
+        <a class="btn btn-danger"
+           th:attr="data-codigo=${atividade.id}"
+           onclick="removerAtividade(this)">
+            X
+        </a>
+    </div>
+</div>
